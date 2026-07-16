@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FutureTech Expo</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+      <a class="navbar-brand" href="#home">FutureTech Expo</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto gap-3">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#features">Headlines</a></li>
+          <li class="nav-item"><a class="nav-link" href="#stats">Event</a></li>
+          <li class="nav-item"><a class="nav-link" href="#register">Register</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header id="home" class="container my-5">
+    <div class="hero text-center text-white">
+      <p class="text-uppercase fw-bold">July 19, 2026 · JAMAICA</p>
+      <h1 class="display-3 fw-bold mb-3">FutureTech Innovation Expo</h1>
+      <p class="lead mb-4">Discover the future of technology with industry leaders.</p>
+      <a href="#register" class="btn btn-primary btn-lg me-2">Explore</a>
+      <a href="#features" class="btn btn-outline-light btn-lg">Learn More</a>
+    </div>
+  </header>
+
+  <section id="features" class="container my-5">
+    <h2 class="text-center mb-5">Headlines</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card feature-card h-100 p-3 d-flex flex-column">
+          <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=600&q=80" class="card-img-top rounded-3 mb-3" alt="AI">
+          <h4>AI</h4>
+          <p>Discovering how AI innovations are shaping tomorrow's world.</p>
+          <button class="btn btn-outline-primary mt-auto view-more-btn" data-topic="ai">
+            <i class="bi bi-info-circle me-1"></i>View More
+          </button>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card feature-card h-100 p-3 d-flex flex-column">
+          <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=600&q=80" class="card-img-top rounded-3 mb-3" alt="Cybersecurity">
+          <h4>Cybersecurity</h4>
+          <p>Learn modern defense strategies against evolving digital threats.</p>
+          <button class="btn btn-outline-primary mt-auto view-more-btn" data-topic="cybersecurity">
+            <i class="bi bi-shield-lock me-1"></i>View More
+          </button>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card feature-card h-100 p-3 d-flex flex-column">
+          <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=600&q=80" class="card-img-top rounded-3 mb-3" alt="Cloud">
+          <h4>Cloud</h4>
+          <p>Explore scalable cloud platforms powering global infrastructure.</p>
+          <button class="btn btn-outline-primary mt-auto view-more-btn" data-topic="cloud">
+            <i class="bi bi-cloud-fill me-1"></i>View More
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="stats" class="container my-5">
+    <h2 class="text-center mb-4">Event</h2>
+    <p class="text-center mb-5">Numbers that show our growth and attendee engagement.</p>
+    <div class="row g-4 text-center">
+      <div class="col-md-4">
+        <div class="card stat-card p-4">
+          <h2 class="counter" data-target="5000" id="attendeeCounter">0</h2>
+          <p class="mb-0">Registered Attendees</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card stat-card p-4">
+          <h2 class="counter" data-target="50">0</h2>
+          <p class="mb-0">Expert Speakers</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card stat-card p-4">
+          <h2 class="counter" data-target="120">0</h2>
+          <p class="mb-0">Sessions</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="register" class="container my-5">
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <div class="card p-4 p-md-5">
+          <h2 class="text-center mb-3">Register</h2>
+          <div id="welcome" class="alert alert-info">Welcome! Start your registration below.</div>
+
+          <div class="mb-3">
+            <label class="form-label">Form Completion</label>
+            <div class="progress">
+              <div id="progressBar" class="progress-bar bg-danger" role="progressbar" style="width: 0%">0%</div>
+            </div>
+          </div>
+
+          <form id="registrationForm" novalidate>
+            <div class="mb-3">
+              <label for="fullName" class="form-label">Full Name</label>
+              <input type="text" class="form-control" id="fullName" placeholder="Please enter your name." required>
+              <div class="invalid-feedback"></div>
+            </div>
+
+            <div class="mb-3">
+              <label for="email" class="form-label">Email</label>
+              <input type="email" class="form-control" id="email" placeholder="Enter a valid email." required>
+              <div class="invalid-feedback"></div>
+            </div>
+
+            <div class="mb-3">
+              <label for="password" class="form-label">Password</label>
+              <div class="input-group">
+                <input type="password" class="form-control" id="password" required>
+                <span id="strength" class="badge bg-secondary ms-2 align-self-center me-2">Weak</span>
+              </div>
+              <div class="invalid-feedback"></div>
+            </div>
+
+            <div class="mb-3">
+              <label for="comments" class="form-label">Comments</label>
+              <textarea class="form-control" id="comments" rows="3" maxlength="200" placeholder="Comments"></textarea>
+              <div class="d-flex justify-content-between">
+                <div class="invalid-feedback"></div>
+                <small class="text-muted"><span id="charCount">0</span> /200</small>
+              </div>
+            </div>
+
+            <div class="mb-3 form-check">
+              <input type="checkbox" class="form-check-input" id="terms" required>
+              <label class="form-check-label" for="terms">I agree to the terms.</label>
+              <div class="invalid-feedback"></div>
+            </div>
+
+            <button type="submit" class="btn btn-primary w-100" id="submitBtn">
+              <i class="bi bi-send-fill me-2"></i>Register
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="text-center py-4">
+    <p class="mb-0">&copy; 2026 FutureTech Expo TT (JM) · All rights reserved.</p>
+  </footer>
+
+  <!-- Modal for topic details -->
+  <div class="modal fade" id="topicModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content">
+        <div class="modal-header border-0">
+          <h3 class="modal-title" id="topicModalTitle">Topic</h3>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <img id="topicModalImage" src="" alt="" class="img-fluid rounded-3 mb-3" style="max-height: 280px; width: 100%; object-fit: cover;">
+          <p id="topicModalDescription" class="lead mb-3"></p>
+          <h5 class="mt-4">What You'll Learn</h5>
+          <ul id="topicModalHighlights" class="list-unstyled"></ul>
+          <h5 class="mt-4">Featured Speakers</h5>
+          <div id="topicModalSpeakers" class="d-flex flex-wrap gap-2"></div>
+        </div>
+        <div class="modal-footer border-0">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+          <button type="button" class="btn btn-primary" id="modalRegisterBtn">
+            <i class="bi bi-pencil-square me-1"></i>Register Now
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Success -->
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="successToast" class="toast align-items-center text-white bg-success border-0" role="alert">
+      <div class="d-flex">
+        <div class="toast-body">Registration completed!</div>
+        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
