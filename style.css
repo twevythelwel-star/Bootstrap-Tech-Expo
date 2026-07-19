@@ -7,6 +7,18 @@ body {
   color: #f4f4f4;
 }
 
+a { color: inherit; }
+
+.navbar,
+.navbar .nav-link,
+.navbar .navbar-brand,
+.hero,
+.hero *,
+footer,
+footer * {
+  color: #f8f9fa;
+}
+
 /* Hero */
 .hero {
   background: linear-gradient(rgba(0,0,0,.45), rgba(0,0,0,.45)),
@@ -20,6 +32,12 @@ body {
 .hero:hover > * { transform: translateY(-2px); transition: transform .3s; }
 
 /* Cards */
+.card, .feature-card, .stat-card,
+.modal-content, .modal-header, .modal-body, .modal-footer,
+.alert, .alert * {
+  color: #212529;
+}
+
 .card, .feature-card, .stat-card {
   background: #fff;
   border: none;
@@ -44,21 +62,41 @@ body {
   color: #212529;
   transition: border-color .25s, box-shadow .25s, transform .25s;
 }
+.form-control::placeholder { color: #6c757d; }
 .form-control:focus {
   border-color: #6610f2;
   box-shadow: 0 0 0 .25rem rgba(102,16,242,.18);
   transform: translateY(-1px);
 }
 
+.form-label, .form-check-label {
+  color: #212529;
+}
+
 .progress { height: 24px; border-radius: 999px; background: #e9ecef; overflow: hidden; }
 .progress-bar { font-weight: 700; transition: width .4s, background-color .4s; }
 
 #strength { display: inline-flex; align-items: center; padding: .25rem .5rem; border-radius: 999px; }
-#charCount { font-weight: 600; }
+#charCount { font-weight: 600; color: #212529; }
 
 /* Buttons & Footer */
 .btn-primary:hover { transform: scale(1.03); box-shadow: 0 12px 20px rgba(0,123,255,.24); }
 .btn-outline-light:hover { transform: scale(1.02); background-color: rgba(255,255,255,.12); }
+.btn-outline-light { color: #fff; border-color: rgba(255,255,255,.6); }
+
+.modal-title, .modal-body, .modal-footer,
+.modal-body p, .modal-body li, .modal-body h5 {
+  color: #212529;
+}
+
+.speaker-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: .45rem .7rem;
+  border-radius: 999px;
+  background: #f8f9fa;
+  color: #212529;
+}
 
 footer {
   margin-top: 50px;
@@ -66,6 +104,7 @@ footer {
   background: rgba(0,0,0,.3);
   border-radius: 18px;
 }
+footer p { color: #f8f9fa; }
 
 /* Responsive */
 @media (max-width: 768px) {
